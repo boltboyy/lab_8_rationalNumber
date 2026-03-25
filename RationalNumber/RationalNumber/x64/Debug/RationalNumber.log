@@ -1,0 +1,10 @@
+﻿  Main.cpp
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(86,18): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(88,18): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(90,18): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(92,18): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(106,28): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(107,28): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(108,28): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\RationalNumber\Main.cpp(109,28): warning C4566: character represented by universal-character-name '\u2192' cannot be represented in the current code page (1251)
+  RationalNumber.vcxproj -> E:\1_math_tast\2025-2026\!!!Влад\прога\1_SEM+Cpp\RationalNumber\x64\Debug\RationalNumber.exe
